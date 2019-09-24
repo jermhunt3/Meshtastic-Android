@@ -1236,3 +1236,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 * @somenice made their first contribution in https://github.com/meshtastic/Meshtastic-Android/pull/5325
 
 <!-- RELEASED_END -->
+
+## 2019-09-24
+- Handle the partial write case and retry the remaining bytes
