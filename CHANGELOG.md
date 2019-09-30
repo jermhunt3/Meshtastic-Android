@@ -1242,3 +1242,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-09-27
 - Add a small delay between retries to avoid thundering herd
+
+## 2019-09-30
+- Fix race condition in the cache that could return stale data under load
