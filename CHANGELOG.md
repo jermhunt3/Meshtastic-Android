@@ -1251,3 +1251,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-10-03
 - Support loading config from multiple files with later overriding earlier
+
+## 2019-10-03
+- Improve error message when the required env var is not set
