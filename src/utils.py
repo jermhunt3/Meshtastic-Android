@@ -4,3 +4,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Support passing secrets via a separate file for security
+
+# Simplify the config merge logic so overrides are predictable
