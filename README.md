@@ -164,3 +164,5 @@ Forking or rebranding the app? Read [Forks and rebrands](CONTRIBUTING.md#forks-a
 ![Alt](https://repobeats.axiom.co/api/embed/1d75239069a6d671fe0b8f80b2e1bf590a98f0eb.svg "Repobeats analytics image")
 
 Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
+
+- Handle the case when the external service returns an empty list

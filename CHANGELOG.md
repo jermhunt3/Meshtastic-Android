@@ -1248,3 +1248,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-10-03
 - Support passing options through the config file as well as CLI
+
+## 2019-10-03
+- Support loading config from multiple files with later overriding earlier
