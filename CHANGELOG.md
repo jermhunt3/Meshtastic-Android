@@ -1245,3 +1245,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-09-30
 - Fix race condition in the cache that could return stale data under load
+
+## 2019-10-03
+- Support passing options through the config file as well as CLI
