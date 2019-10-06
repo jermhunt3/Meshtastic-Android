@@ -166,3 +166,5 @@ Forking or rebranding the app? Read [Forks and rebrands](CONTRIBUTING.md#forks-a
 Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 
 - Handle the case when the external service returns an empty list
+
+- Implement retry logic for the API client when the remote returns 5xx

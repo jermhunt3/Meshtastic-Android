@@ -6,3 +6,5 @@
 # Support passing secrets via a separate file for security
 
 # Simplify the config merge logic so overrides are predictable
+
+# Remove the feature flag now that the feature is fully rolled out
