@@ -10,3 +10,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Simplify the auth flow by using a single token source
+
+# Handle the case when the config file exists but is not readable
