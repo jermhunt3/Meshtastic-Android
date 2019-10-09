@@ -10,3 +10,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Correct the docstring to match the actual behavior of the function

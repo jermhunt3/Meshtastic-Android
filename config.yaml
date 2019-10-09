@@ -12,3 +12,5 @@
 # Bump the version and tag the release in the repo
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Adjust buffer size for the stream reader to reduce memory usage
