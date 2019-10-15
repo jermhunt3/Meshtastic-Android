@@ -1254,3 +1254,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-10-03
 - Improve error message when the required env var is not set
+
+## 2019-10-15
+- Simplify the main loop by extracting request handling into a dedicated function
