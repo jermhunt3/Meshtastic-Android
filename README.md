@@ -176,3 +176,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Correct the formula used for calculating the backoff delay
 
 - Implement a simple metrics endpoint for Prometheus scraping
+
+- Bump version to 1.2.0 and add changelog entry for the new features

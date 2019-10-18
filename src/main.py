@@ -16,3 +16,5 @@
 # Add integration tests for the new export endpoint
 
 # Fix the off-by-one error in the date range iterator
+
+# Improve the setup script to check for required tools before running
