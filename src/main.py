@@ -14,3 +14,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Add integration tests for the new export endpoint
+
+# Fix the off-by-one error in the date range iterator

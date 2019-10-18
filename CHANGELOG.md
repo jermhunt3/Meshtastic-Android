@@ -1260,3 +1260,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-10-18
 - Simplify the auth flow by using a single token source
+
+## 2019-10-18
+- Implement request ID propagation for better tracing across services
