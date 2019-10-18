@@ -1257,3 +1257,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-10-15
 - Simplify the main loop by extracting request handling into a dedicated function
+
+## 2019-10-18
+- Simplify the auth flow by using a single token source

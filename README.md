@@ -174,3 +174,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Handle the duplicate key case by merging the values instead of failing
 
 - Correct the formula used for calculating the backoff delay
+
+- Implement a simple metrics endpoint for Prometheus scraping
