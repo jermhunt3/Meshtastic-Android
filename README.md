@@ -178,3 +178,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Implement a simple metrics endpoint for Prometheus scraping
 
 - Bump version to 1.2.0 and add changelog entry for the new features
+
+- Bump the dependency to fix the compatibility issue with Python 3.12
