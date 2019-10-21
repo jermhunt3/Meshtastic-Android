@@ -18,3 +18,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Improve the setup script to check for required tools before running
+
+# Adjust buffer size for the stream reader to reduce memory usage
