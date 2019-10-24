@@ -24,3 +24,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Update README with installation steps and environment variable documentation
+
+# Support custom headers in the client for API key or auth tokens
