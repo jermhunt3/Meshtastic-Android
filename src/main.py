@@ -22,3 +22,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Update README with installation steps and environment variable documentation

@@ -14,3 +14,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Handle missing optional field in the response without raising

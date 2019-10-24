@@ -18,3 +18,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Clean up debug print statements before the release
+
+# Improve the startup time by lazy-loading the heavy modules
