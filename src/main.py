@@ -20,3 +20,5 @@
 # Improve the setup script to check for required tools before running
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Fix the ordering of middleware so auth runs before the handler

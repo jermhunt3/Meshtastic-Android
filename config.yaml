@@ -20,3 +20,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Refactor utils to use a single source of truth for default values
+
+# Improve the startup time by lazy-loading the heavy modules
