@@ -20,3 +20,5 @@
 # Clean up debug print statements before the release
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Simplify the main loop by extracting request handling into a dedicated function
