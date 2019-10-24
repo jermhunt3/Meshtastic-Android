@@ -16,3 +16,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Handle missing optional field in the response without raising
+
+# Clean up the formatting and run the linter on the changed files

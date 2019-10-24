@@ -184,3 +184,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Adjust the batch size to reduce memory usage on large inputs
 
 - Remove the deprecated wrapper and use the library API directly
+
+- Update the example config with all available options and comments
