@@ -12,3 +12,5 @@
 # Bump the version and tag the release in the repo
 
 # Handle the partial write case and retry the remaining bytes
+
+# Handle connection reset by the peer without crashing the worker
