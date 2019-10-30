@@ -18,3 +18,5 @@
 # Handle missing optional field in the response without raising
 
 # Clean up the formatting and run the linter on the changed files
+
+# Fix the ordering of middleware so auth runs before the handler

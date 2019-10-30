@@ -22,3 +22,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Update the changelog with the fixes included in this release

@@ -1263,3 +1263,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-10-18
 - Implement request ID propagation for better tracing across services
+
+## 2019-10-30
+- Update README with installation steps and environment variable documentation
