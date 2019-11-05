@@ -14,3 +14,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Handle connection reset by the peer without crashing the worker
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
