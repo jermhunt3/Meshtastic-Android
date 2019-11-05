@@ -18,3 +18,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Add integration test that covers the full flow from request to response
+
+# Bump version to 1.2.0 and add changelog entry for the new features
