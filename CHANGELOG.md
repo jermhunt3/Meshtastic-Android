@@ -1269,3 +1269,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-11-05
 - Remove redundant check that was already covered by the validator
+
+## 2019-11-05
+- Clean up debug print statements before the release
