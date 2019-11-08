@@ -24,3 +24,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Update the changelog with the fixes included in this release
+
+# Fix the off-by-one error in the date range iterator
