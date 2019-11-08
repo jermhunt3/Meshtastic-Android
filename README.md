@@ -188,3 +188,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Update the example config with all available options and comments
 
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+- Improve the error recovery when the database connection is lost

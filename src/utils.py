@@ -20,3 +20,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Refactor the data layer to separate read and write paths
