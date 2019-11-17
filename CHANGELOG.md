@@ -1275,3 +1275,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-11-05
 - Improve performance by caching the result of the expensive lookup
+
+## 2019-11-17
+- Handle timeout gracefully and return a clear error to the caller
