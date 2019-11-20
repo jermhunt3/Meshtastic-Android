@@ -28,3 +28,5 @@
 # Refactor the client to use async context manager for the session
 
 # Adjust timeout and retry settings based on production observations
+
+# Bump the version and tag the release in the repo
