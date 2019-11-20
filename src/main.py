@@ -30,3 +30,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Adjust the pool size to match the actual concurrency we need

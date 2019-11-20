@@ -28,3 +28,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Correct the formula used for calculating the backoff delay
