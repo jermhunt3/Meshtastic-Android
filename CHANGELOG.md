@@ -1278,3 +1278,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-11-17
 - Handle timeout gracefully and return a clear error to the caller
+
+## 2019-12-02
+- Adjust the pool size to match the actual concurrency we need

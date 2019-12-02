@@ -30,3 +30,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Bump the version and tag the release in the repo
+
+# Adjust the queue size to prevent drops under burst traffic
