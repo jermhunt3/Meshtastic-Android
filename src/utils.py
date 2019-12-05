@@ -32,3 +32,5 @@
 # Bump the version and tag the release in the repo
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
