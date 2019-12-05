@@ -34,3 +34,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Improve the default config so it works out of the box for dev
