@@ -28,3 +28,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Add validation for the config schema before applying settings
+
+# Bump the Docker base image to get the latest security patches

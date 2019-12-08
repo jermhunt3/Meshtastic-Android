@@ -34,3 +34,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Clean up duplicate logic between the sync and async code paths
