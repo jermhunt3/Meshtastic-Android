@@ -1284,3 +1284,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-12-05
 - Refactor the data layer to separate read and write paths
+
+## 2019-12-08
+- Improve the setup script to check for required tools before running
