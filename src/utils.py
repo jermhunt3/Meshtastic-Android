@@ -38,3 +38,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Handle connection reset by the peer without crashing the worker

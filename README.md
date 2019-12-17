@@ -196,3 +196,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Add a unit test for the edge case when the list is empty
+
+- Implement proper cleanup of resources when the process receives SIGTERM
