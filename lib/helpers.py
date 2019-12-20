@@ -36,3 +36,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Handle connection reset by the peer without crashing the worker
+
+# Implement a small in-memory cache for the config to avoid re-reading
