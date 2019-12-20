@@ -30,3 +30,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Adjust timeout and retry settings based on production observations
+
+# Handle the case when the external service returns an empty list

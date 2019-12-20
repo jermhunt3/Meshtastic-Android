@@ -200,3 +200,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Implement proper cleanup of resources when the process receives SIGTERM
 
 - Support passing secrets via a separate file for security
+
+- Refactor the helper to accept an optional callback for progress
