@@ -32,3 +32,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Add a comment explaining why we disable the linter on this line

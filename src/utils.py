@@ -40,3 +40,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Handle connection reset by the peer without crashing the worker
+
+# Simplify the config validation by using a declarative schema
