@@ -38,3 +38,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Improve the default config so it works out of the box for dev
