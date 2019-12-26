@@ -1287,3 +1287,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-12-08
 - Improve the setup script to check for required tools before running
+
+## 2019-12-26
+- Adjust the default concurrency limit based on load test results
