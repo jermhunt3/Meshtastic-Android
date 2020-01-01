@@ -1293,3 +1293,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2019-12-26
 - Handle the duplicate key case by merging the values instead of failing
+
+## 2020-01-01
+- Add a smoke test that runs in CI to catch obvious regressions

@@ -40,3 +40,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Improve the default config so it works out of the box for dev
+
+# Refactor the main entry point to make it easier to test
