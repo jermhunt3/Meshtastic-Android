@@ -42,3 +42,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
