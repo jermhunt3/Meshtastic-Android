@@ -48,3 +48,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Add integration tests for the new export endpoint
+
+# Improve the setup script to check for required tools before running

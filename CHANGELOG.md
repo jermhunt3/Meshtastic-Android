@@ -1299,3 +1299,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-01-07
 - Implement request ID propagation for better tracing across services
+
+## 2020-01-25
+- Handle the duplicate key case by merging the values instead of failing
