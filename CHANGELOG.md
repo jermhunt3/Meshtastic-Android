@@ -1302,3 +1302,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-01-25
 - Handle the duplicate key case by merging the values instead of failing
+
+## 2020-01-28
+- Fix the ordering of middleware so auth runs before the handler
