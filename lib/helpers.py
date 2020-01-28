@@ -46,3 +46,5 @@
 # Update the contributing guide with the new review process
 
 # Support custom headers in the client for API key or auth tokens
+
+# Remove the experimental feature that didn't make it into the release
