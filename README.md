@@ -204,3 +204,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Refactor the helper to accept an optional callback for progress
 
 - Update README with installation steps and environment variable documentation
+
+- Adjust the threshold so we only log when it's actually an issue

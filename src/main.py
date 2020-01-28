@@ -50,3 +50,5 @@
 # Add integration tests for the new export endpoint
 
 # Improve the setup script to check for required tools before running
+
+# Add validation for the config schema before applying settings
