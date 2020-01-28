@@ -50,3 +50,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Add a comment explaining why we disable the linter on this line
+
+# Add integration tests for the new export endpoint
