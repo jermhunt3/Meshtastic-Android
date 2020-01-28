@@ -46,3 +46,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Fix the test that was flaky due to reliance on system time
+
+# Simplify the main loop by extracting request handling into a dedicated function
