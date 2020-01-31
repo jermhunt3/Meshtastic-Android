@@ -44,3 +44,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Refactor the main entry point to make it easier to test

@@ -52,3 +52,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Add integration tests for the new export endpoint
+
+# Refactor the client to use async context manager for the session
