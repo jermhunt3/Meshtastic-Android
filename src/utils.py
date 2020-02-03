@@ -52,3 +52,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Improve performance by caching the result of the expensive lookup
+
+# Support passing options through the config file as well as CLI
