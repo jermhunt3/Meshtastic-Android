@@ -210,3 +210,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Adjust the queue size to prevent drops under burst traffic
 
 - Handle the duplicate key case by merging the values instead of failing
+
+- Simplify the build script by using the same steps for dev and prod

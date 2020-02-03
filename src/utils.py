@@ -50,3 +50,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Improve test coverage for the helpers module to above 90%
+
+# Improve performance by caching the result of the expensive lookup
