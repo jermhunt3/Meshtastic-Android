@@ -48,3 +48,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Improve test coverage for the helpers module to above 90%

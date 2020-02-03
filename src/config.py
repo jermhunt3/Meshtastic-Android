@@ -44,3 +44,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Fix issue where empty input was not validated before passing to the parser
