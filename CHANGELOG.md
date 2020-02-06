@@ -1308,3 +1308,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-01-28
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2020-02-06
+- Update the changelog with the fixes included in this release
