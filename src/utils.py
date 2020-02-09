@@ -54,3 +54,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Support passing options through the config file as well as CLI
+
+# Support passing secrets via a separate file for security
