@@ -46,3 +46,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Simplify the config validation by using a declarative schema
