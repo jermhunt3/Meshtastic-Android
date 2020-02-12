@@ -56,3 +56,5 @@
 # Support passing options through the config file as well as CLI
 
 # Support passing secrets via a separate file for security
+
+# Improve error message when the required env var is not set
