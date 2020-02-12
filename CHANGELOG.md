@@ -1314,3 +1314,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-02-12
 - Correct the logic that determined whether to use cache or not
+
+## 2020-02-12
+- Improve test coverage for the helpers module to above 90%
