@@ -1311,3 +1311,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-02-06
 - Update the changelog with the fixes included in this release
+
+## 2020-02-12
+- Correct the logic that determined whether to use cache or not
