@@ -212,3 +212,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Handle the duplicate key case by merging the values instead of failing
 
 - Simplify the build script by using the same steps for dev and prod
+
+- Handle the duplicate key case by merging the values instead of failing

@@ -48,3 +48,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Simplify the config validation by using a declarative schema
+
+# Adjust the threshold so we only log when it's actually an issue
