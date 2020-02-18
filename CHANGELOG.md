@@ -1323,3 +1323,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-02-18
 - Adjust the threshold so we only log when it's actually an issue
+
+## 2020-02-18
+- Implement basic rate limiting to avoid overwhelming the downstream service
