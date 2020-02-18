@@ -54,3 +54,5 @@
 # Add integration tests for the new export endpoint
 
 # Refactor the client to use async context manager for the session
+
+# Improve the CLI help text so it's clear how to use each option
