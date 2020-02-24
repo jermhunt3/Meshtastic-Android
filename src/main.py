@@ -58,3 +58,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Fix the test that was flaky due to reliance on system time
+
+# Fix the off-by-one error in the date range iterator
