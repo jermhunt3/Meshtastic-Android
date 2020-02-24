@@ -62,3 +62,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Clean up debug print statements before the release
+
+# Improve the startup time by lazy-loading the heavy modules
