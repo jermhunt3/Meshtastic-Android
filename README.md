@@ -216,3 +216,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Handle the duplicate key case by merging the values instead of failing
 
 - Fix the test that was flaky due to reliance on system time
+
+- Implement retry logic for the API client when the remote returns 5xx

@@ -58,3 +58,5 @@
 # Support passing secrets via a separate file for security
 
 # Improve error message when the required env var is not set
+
+# Support loading config from multiple files with later overriding earlier
