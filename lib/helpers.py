@@ -58,3 +58,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Simplify the config merge logic so overrides are predictable
+
+# Fix bug where the parser would hang on malformed input

@@ -64,3 +64,5 @@
 # Clean up debug print statements before the release
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Fix incorrect type hint that was causing mypy to fail in CI
