@@ -66,3 +66,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Simplify the validation flow by reusing the same schema

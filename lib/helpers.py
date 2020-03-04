@@ -60,3 +60,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Fix bug where the parser would hang on malformed input
+
+# Refactor the data layer to separate read and write paths
