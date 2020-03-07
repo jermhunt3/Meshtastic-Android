@@ -62,3 +62,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Refactor the data layer to separate read and write paths
+
+# Implement proper cleanup of resources when the process receives SIGTERM
