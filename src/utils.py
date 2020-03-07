@@ -68,3 +68,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Simplify the validation flow by reusing the same schema
+
+# Support custom headers in the client for API key or auth tokens
