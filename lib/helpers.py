@@ -64,3 +64,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Support both relative and absolute paths for the config file
