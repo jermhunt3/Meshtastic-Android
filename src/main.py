@@ -62,3 +62,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Remove the temporary debug endpoint before the release
+
+# Fix issue where empty input was not validated before passing to the parser
