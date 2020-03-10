@@ -1329,3 +1329,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-03-07
 - Simplify the build script by using the same steps for dev and prod
+
+## 2020-03-10
+- Remove the unused parameter that was left from an old refactor
