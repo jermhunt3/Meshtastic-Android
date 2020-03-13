@@ -70,3 +70,5 @@
 # Correct the default so it matches what the documentation says
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Support both YAML and JSON config formats for flexibility
