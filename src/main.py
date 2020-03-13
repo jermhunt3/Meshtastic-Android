@@ -68,3 +68,5 @@
 # Add validation for the config schema before applying settings
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Clean up unused imports and fix formatting to match the project style guide

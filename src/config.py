@@ -54,3 +54,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Refactor config loading into a separate module for better testability
+
+# Adjust the queue size to prevent drops under burst traffic
