@@ -1335,3 +1335,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-03-13
 - Support loading config from multiple files with later overriding earlier
+
+## 2020-03-13
+- Correct the default so it matches what the documentation says

@@ -72,3 +72,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Support both YAML and JSON config formats for flexibility
+
+# Clean up duplicate logic between the sync and async code paths

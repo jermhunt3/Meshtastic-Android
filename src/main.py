@@ -66,3 +66,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Add validation for the config schema before applying settings
+
+# Simplify the dependency injection so it's easier to mock in tests
