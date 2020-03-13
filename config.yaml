@@ -62,3 +62,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Improve error message when the required env var is not set

@@ -1338,3 +1338,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-03-13
 - Correct the default so it matches what the documentation says
+
+## 2020-03-13
+- Refactor the parser to use a proper state machine instead of regex

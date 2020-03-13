@@ -72,3 +72,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Support passing options through the config file as well as CLI
