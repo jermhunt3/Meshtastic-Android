@@ -68,3 +68,5 @@
 # Support both relative and absolute paths for the config file
 
 # Correct the default so it matches what the documentation says
+
+# Refactor error handling to use a custom exception hierarchy
