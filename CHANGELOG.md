@@ -1332,3 +1332,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-03-10
 - Remove the unused parameter that was left from an old refactor
+
+## 2020-03-13
+- Support loading config from multiple files with later overriding earlier

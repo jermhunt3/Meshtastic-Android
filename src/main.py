@@ -64,3 +64,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Add validation for the config schema before applying settings
