@@ -224,3 +224,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Simplify the config validation by using a declarative schema
 
 - Simplify the main loop by extracting request handling into a dedicated function
+
+- Support custom headers in the client for API key or auth tokens
