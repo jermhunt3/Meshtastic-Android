@@ -220,3 +220,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Implement retry logic for the API client when the remote returns 5xx
 
 - Correct the formula used for calculating the backoff delay
+
+- Simplify the config validation by using a declarative schema

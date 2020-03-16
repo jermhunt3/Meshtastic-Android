@@ -1341,3 +1341,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-03-13
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2020-03-16
+- Fix the encoding issue when reading config files with non-ASCII
