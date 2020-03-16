@@ -222,3 +222,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Correct the formula used for calculating the backoff delay
 
 - Simplify the config validation by using a declarative schema
+
+- Simplify the main loop by extracting request handling into a dedicated function
