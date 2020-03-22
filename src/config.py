@@ -56,3 +56,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Adjust timeout and retry settings based on production observations
