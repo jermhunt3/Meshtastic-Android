@@ -72,3 +72,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Bump the tool version and update the pre-commit hook config
+
+# Simplify the validation flow by reusing the same schema
