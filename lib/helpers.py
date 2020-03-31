@@ -80,3 +80,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Improve test coverage for the helpers module to above 90%
+
+# Update README with installation steps and environment variable documentation

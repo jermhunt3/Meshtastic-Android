@@ -74,3 +74,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Simplify the validation flow by reusing the same schema
+
+# Fix incorrect type hint that was causing mypy to fail in CI
