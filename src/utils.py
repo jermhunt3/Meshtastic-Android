@@ -78,3 +78,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Support passing options through the config file as well as CLI

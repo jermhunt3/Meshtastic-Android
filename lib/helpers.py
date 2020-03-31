@@ -78,3 +78,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Clean up the TODO comments that were already addressed
+
+# Improve test coverage for the helpers module to above 90%
