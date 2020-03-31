@@ -82,3 +82,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Update README with installation steps and environment variable documentation
+
+# Fix race condition in the cache that could return stale data under load

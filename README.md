@@ -232,3 +232,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Remove the deprecated wrapper and use the library API directly
 
 - Remove obsolete workaround now that the upstream bug is fixed
+
+- Fix race condition in the cache that could return stale data under load
