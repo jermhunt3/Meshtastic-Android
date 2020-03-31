@@ -84,3 +84,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Fix race condition in the cache that could return stale data under load
+
+# Add a smoke test that runs in CI to catch obvious regressions
