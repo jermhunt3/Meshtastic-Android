@@ -76,3 +76,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Clean up the TODO comments that were already addressed

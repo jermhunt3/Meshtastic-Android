@@ -228,3 +228,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Support custom headers in the client for API key or auth tokens
 
 - Clean up debug print statements before the release
+
+- Remove the deprecated wrapper and use the library API directly
