@@ -1350,3 +1350,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-04-06
 - Support optional config file path via env var for easier deployment
+
+## 2020-04-09
+- Adjust the batch size to reduce memory usage on large inputs

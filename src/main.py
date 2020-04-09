@@ -82,3 +82,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Add a note in the README about the breaking change in 2.0
