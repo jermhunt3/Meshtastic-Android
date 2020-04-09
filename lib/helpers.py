@@ -88,3 +88,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Fix the test that was flaky due to reliance on system time
+
+# Remove the feature flag now that the feature is fully rolled out
