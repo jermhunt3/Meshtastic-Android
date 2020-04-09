@@ -82,3 +82,5 @@
 # Support passing options through the config file as well as CLI
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Fix the memory leak in the long-running worker process
