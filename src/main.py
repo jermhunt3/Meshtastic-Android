@@ -84,3 +84,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Add a note in the README about the breaking change in 2.0
+
+# Clean up unused imports and fix formatting to match the project style guide
