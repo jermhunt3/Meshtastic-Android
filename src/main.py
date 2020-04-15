@@ -86,3 +86,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Add integration tests for the new export endpoint

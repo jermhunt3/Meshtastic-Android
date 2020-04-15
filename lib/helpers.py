@@ -90,3 +90,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Refactor the client to use async context manager for the session
