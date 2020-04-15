@@ -236,3 +236,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Fix race condition in the cache that could return stale data under load
 
 - Simplify the config merge logic so overrides are predictable
+
+- Simplify the CLI by merging the two similar subcommands into one
