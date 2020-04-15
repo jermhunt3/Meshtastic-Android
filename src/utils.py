@@ -84,3 +84,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Fix the memory leak in the long-running worker process
+
+# Add integration tests for the new export endpoint
