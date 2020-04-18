@@ -86,3 +86,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Add integration tests for the new export endpoint
+
+# Improve performance by caching the result of the expensive lookup

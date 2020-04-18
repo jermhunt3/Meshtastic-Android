@@ -1356,3 +1356,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-04-15
 - Adjust timeout and retry settings based on production observations
+
+## 2020-04-18
+- Handle connection reset by the peer without crashing the worker
