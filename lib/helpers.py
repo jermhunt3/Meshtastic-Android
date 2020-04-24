@@ -94,3 +94,5 @@
 # Refactor the client to use async context manager for the session
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Support both relative and absolute paths for the config file
