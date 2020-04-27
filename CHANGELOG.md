@@ -1359,3 +1359,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-04-18
 - Handle connection reset by the peer without crashing the worker
+
+## 2020-04-27
+- Refactor utils to use a single source of truth for default values
