@@ -88,3 +88,5 @@
 # Add integration tests for the new export endpoint
 
 # Improve performance by caching the result of the expensive lookup
+
+# Correct the logic that determined whether to use cache or not

@@ -1362,3 +1362,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-04-27
 - Refactor utils to use a single source of truth for default values
+
+## 2020-04-27
+- Improve the CLI help text so it's clear how to use each option
