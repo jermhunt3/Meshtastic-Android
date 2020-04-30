@@ -1365,3 +1365,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-04-27
 - Improve the CLI help text so it's clear how to use each option
+
+## 2020-04-30
+- Fix the ordering of middleware so auth runs before the handler
