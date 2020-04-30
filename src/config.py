@@ -66,3 +66,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Adjust default timeout value to prevent premature connection drops
