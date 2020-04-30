@@ -240,3 +240,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Simplify the CLI by merging the two similar subcommands into one
 
 - Simplify the config merge logic so overrides are predictable
+
+- Refactor config loading into a separate module for better testability
