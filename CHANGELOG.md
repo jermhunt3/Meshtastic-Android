@@ -1368,3 +1368,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-04-30
 - Fix the ordering of middleware so auth runs before the handler
+
+## 2020-05-09
+- Clean up unused imports and fix formatting to match the project style guide
