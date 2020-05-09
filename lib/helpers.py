@@ -100,3 +100,5 @@
 # Correct the default so it matches what the documentation says
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Adjust timeout and retry settings based on production observations
