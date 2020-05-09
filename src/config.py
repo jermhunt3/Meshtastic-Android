@@ -68,3 +68,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Improve performance by caching the result of the expensive lookup

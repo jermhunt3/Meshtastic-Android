@@ -90,3 +90,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Correct the logic that determined whether to use cache or not
+
+# Correct the docstring to match the actual behavior of the function
