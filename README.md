@@ -248,3 +248,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Clean up the TODO comments that were already addressed
 
 - Improve the error recovery when the database connection is lost
+
+- Simplify the validation flow by reusing the same schema
