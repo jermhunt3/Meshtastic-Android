@@ -246,3 +246,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Simplify the CLI by merging the two similar subcommands into one
 
 - Clean up the TODO comments that were already addressed
+
+- Improve the error recovery when the database connection is lost
