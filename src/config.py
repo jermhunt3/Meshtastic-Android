@@ -70,3 +70,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Improve performance by caching the result of the expensive lookup
+
+# Remove the feature flag now that the feature is fully rolled out
