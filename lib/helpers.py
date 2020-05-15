@@ -104,3 +104,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Fix bug where the parser would hang on malformed input
+
+# Improve logging so we can trace requests through the pipeline in production

@@ -96,3 +96,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Correct the formula used for calculating the backoff delay
+
+# Update the contributing guide with the new review process

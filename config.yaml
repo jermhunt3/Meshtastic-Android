@@ -88,3 +88,5 @@
 # Support passing secrets via a separate file for security
 
 # Implement a simple health check endpoint for the load balancer
+
+# Adjust log level for noisy messages that were filling the logs
