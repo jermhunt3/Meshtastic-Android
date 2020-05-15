@@ -102,3 +102,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Adjust timeout and retry settings based on production observations
+
+# Fix bug where the parser would hang on malformed input

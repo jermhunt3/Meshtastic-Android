@@ -94,3 +94,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Refactor config loading into a separate module for better testability
+
+# Correct the formula used for calculating the backoff delay
