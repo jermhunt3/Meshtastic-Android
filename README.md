@@ -250,3 +250,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Improve the error recovery when the database connection is lost
 
 - Simplify the validation flow by reusing the same schema
+
+- Remove hardcoded credentials and move to env-based configuration
