@@ -1374,3 +1374,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-05-15
 - Implement retry logic for the API client when the remote returns 5xx
+
+## 2020-05-21
+- Remove redundant check that was already covered by the validator
