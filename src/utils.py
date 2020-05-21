@@ -96,3 +96,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Improve logging so we can trace requests through the pipeline in production

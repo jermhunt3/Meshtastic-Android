@@ -108,3 +108,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Improve the default config so it works out of the box for dev
