@@ -110,3 +110,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Improve the default config so it works out of the box for dev
+
+# Fix the off-by-one error in the date range iterator

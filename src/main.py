@@ -98,3 +98,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Update the contributing guide with the new review process
+
+# Simplify the validation flow by reusing the same schema
