@@ -98,3 +98,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Handle the partial write case and retry the remaining bytes
+
+# Refactor error handling to use a custom exception hierarchy
