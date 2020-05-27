@@ -1383,3 +1383,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-05-24
 - Refactor the helper to accept an optional callback for progress
+
+## 2020-05-27
+- Remove the unused parameter that was left from an old refactor
