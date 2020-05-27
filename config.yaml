@@ -96,3 +96,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Refactor the data layer to separate read and write paths
+
+# Handle the partial write case and retry the remaining bytes
