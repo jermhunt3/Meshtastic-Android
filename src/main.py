@@ -100,3 +100,5 @@
 # Update the contributing guide with the new review process
 
 # Simplify the validation flow by reusing the same schema
+
+# Handle the case when the config file exists but is not readable

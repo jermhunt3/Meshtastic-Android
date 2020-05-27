@@ -100,3 +100,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Adjust buffer size for the stream reader to reduce memory usage

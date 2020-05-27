@@ -1389,3 +1389,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-05-27
 - Update README with installation steps and environment variable documentation
+
+## 2020-05-27
+- Fix issue where empty input was not validated before passing to the parser
