@@ -254,3 +254,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Remove hardcoded credentials and move to env-based configuration
 
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+- Implement fallback to default value when config key is missing

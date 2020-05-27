@@ -100,3 +100,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Handle the partial write case and retry the remaining bytes
+
+# Correct the timestamp format to use ISO 8601 for consistency
