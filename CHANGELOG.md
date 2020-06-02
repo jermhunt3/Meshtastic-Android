@@ -1392,3 +1392,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-05-27
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2020-06-02
+- Refactor the data layer to separate read and write paths

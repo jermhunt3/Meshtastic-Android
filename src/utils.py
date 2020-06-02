@@ -104,3 +104,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Correct the docstring to match the actual behavior of the function
+
+# Refactor error handling to use a custom exception hierarchy
