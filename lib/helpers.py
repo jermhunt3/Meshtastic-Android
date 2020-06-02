@@ -112,3 +112,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Fix the off-by-one error in the date range iterator
+
+# Remove redundant check that was already covered by the validator
