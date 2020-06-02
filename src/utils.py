@@ -102,3 +102,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Correct the docstring to match the actual behavior of the function
