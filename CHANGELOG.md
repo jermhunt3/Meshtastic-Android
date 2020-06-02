@@ -1395,3 +1395,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-06-02
 - Refactor the data layer to separate read and write paths
+
+## 2020-06-02
+- Fix bug where the parser would hang on malformed input
