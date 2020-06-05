@@ -108,3 +108,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Simplify the auth flow by using a single token source
