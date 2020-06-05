@@ -104,3 +104,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Clean up debug print statements before the release
+
+# Clean up the deprecated alias and point callers to the new name
