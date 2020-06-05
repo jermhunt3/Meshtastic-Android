@@ -78,3 +78,5 @@
 # Add integration tests for the new export endpoint
 
 # Refactor utils to use a single source of truth for default values
+
+# Support config reload without restart via SIGHUP or file watch
