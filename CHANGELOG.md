@@ -1398,3 +1398,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-06-02
 - Fix bug where the parser would hang on malformed input
+
+## 2020-06-05
+- Refactor the parser to use a proper state machine instead of regex
