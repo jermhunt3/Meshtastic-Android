@@ -106,3 +106,5 @@
 # Clean up debug print statements before the release
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Correct the formula used for calculating the backoff delay
