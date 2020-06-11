@@ -260,3 +260,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Bump the CI image to use the latest stable runner version
 
 - Correct the docstring to match the actual behavior of the function
+
+- Remove the unused parameter that was left from an old refactor

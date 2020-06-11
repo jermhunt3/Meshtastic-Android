@@ -1404,3 +1404,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-06-11
 - Simplify the dependency injection so it's easier to mock in tests
+
+## 2020-06-11
+- Support optional config file path via env var for easier deployment
