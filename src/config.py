@@ -80,3 +80,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Adjust the batch size to reduce memory usage on large inputs
