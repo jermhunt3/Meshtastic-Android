@@ -106,3 +106,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Update the API docs with the new query parameters and examples
+
+# Implement a simple metrics endpoint for Prometheus scraping
