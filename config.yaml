@@ -108,3 +108,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Correct the formula used for calculating the backoff delay
+
+# Handle the case when the external service returns an empty list
