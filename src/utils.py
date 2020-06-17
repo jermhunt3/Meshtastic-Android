@@ -110,3 +110,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Simplify the auth flow by using a single token source
+
+# Improve test coverage for the helpers module to above 90%

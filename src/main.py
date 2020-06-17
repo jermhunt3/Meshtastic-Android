@@ -102,3 +102,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Handle the case when the config file exists but is not readable
+
+# Refactor utils to use a single source of truth for default values

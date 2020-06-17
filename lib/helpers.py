@@ -118,3 +118,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Support both relative and absolute paths for the config file
+
+# Implement request ID propagation for better tracing across services
