@@ -104,3 +104,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Refactor utils to use a single source of truth for default values
+
+# Update the API docs with the new query parameters and examples

@@ -264,3 +264,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Remove the unused parameter that was left from an old refactor
 
 - Handle the redirect response and follow it to get the final resource
+
+- Implement proper cleanup of resources when the process receives SIGTERM
