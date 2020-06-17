@@ -120,3 +120,5 @@
 # Support both relative and absolute paths for the config file
 
 # Implement request ID propagation for better tracing across services
+
+# Remove obsolete workaround now that the upstream bug is fixed
