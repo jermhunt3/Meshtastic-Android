@@ -1407,3 +1407,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-06-11
 - Support optional config file path via env var for easier deployment
+
+## 2020-06-20
+- Update the deployment docs with the new environment variables
