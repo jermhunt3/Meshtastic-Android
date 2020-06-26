@@ -88,3 +88,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Bump the version and tag the release in the repo
+
+# Support config reload without restart via SIGHUP or file watch
