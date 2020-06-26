@@ -114,3 +114,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Add a note in the README about the breaking change in 2.0
+
+# Update the changelog with the fixes included in this release
