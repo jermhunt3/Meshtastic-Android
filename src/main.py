@@ -108,3 +108,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Update documentation to reflect the new API and usage examples
