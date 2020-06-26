@@ -122,3 +122,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Remove hardcoded credentials and move to env-based configuration
