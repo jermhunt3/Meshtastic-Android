@@ -1410,3 +1410,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-06-20
 - Update the deployment docs with the new environment variables
+
+## 2020-06-26
+- Bump the library version and pin the dependency in requirements

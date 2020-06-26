@@ -86,3 +86,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Improve test coverage for the helpers module to above 90%
+
+# Bump the version and tag the release in the repo
