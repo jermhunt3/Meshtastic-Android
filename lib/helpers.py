@@ -124,3 +124,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Refactor the parser to use a proper state machine instead of regex
