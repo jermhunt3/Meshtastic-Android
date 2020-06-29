@@ -270,3 +270,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Fix issue where empty input was not validated before passing to the parser
 
 - Support both YAML and JSON config formats for flexibility
+
+- Support both relative and absolute paths for the config file
