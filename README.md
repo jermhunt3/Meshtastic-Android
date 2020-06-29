@@ -268,3 +268,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Implement proper cleanup of resources when the process receives SIGTERM
 
 - Fix issue where empty input was not validated before passing to the parser
+
+- Support both YAML and JSON config formats for flexibility
