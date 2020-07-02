@@ -90,3 +90,5 @@
 # Bump the version and tag the release in the repo
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Refactor exports so the public API is clearer and easier to use
