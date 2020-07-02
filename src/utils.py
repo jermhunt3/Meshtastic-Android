@@ -116,3 +116,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Update the changelog with the fixes included in this release
+
+# Handle timeout gracefully and return a clear error to the caller
