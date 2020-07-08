@@ -114,3 +114,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Implement fallback to default value when config key is missing
+
+# Simplify the main loop by extracting request handling into a dedicated function

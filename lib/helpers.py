@@ -126,3 +126,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Implement a small in-memory cache for the config to avoid re-reading

@@ -1413,3 +1413,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-06-26
 - Bump the library version and pin the dependency in requirements
+
+## 2020-07-08
+- Handle the redirect response and follow it to get the final resource
