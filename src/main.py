@@ -116,3 +116,5 @@
 # Implement fallback to default value when config key is missing
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Simplify the validation flow by reusing the same schema

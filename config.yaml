@@ -112,3 +112,5 @@
 # Handle the case when the external service returns an empty list
 
 # Clean up the commented-out code that was left from debugging
+
+# Refactor the parser to use a proper state machine instead of regex
