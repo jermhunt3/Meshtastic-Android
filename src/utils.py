@@ -118,3 +118,5 @@
 # Update the changelog with the fixes included in this release
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Add validation for the config schema before applying settings

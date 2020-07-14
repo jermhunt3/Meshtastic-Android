@@ -122,3 +122,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Remove deprecated CLI flag and update docs to use the new option

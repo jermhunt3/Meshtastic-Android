@@ -1419,3 +1419,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-07-14
 - Bump the tool version and update the pre-commit hook config
+
+## 2020-07-14
+- Support optional config file path via env var for easier deployment
