@@ -120,3 +120,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Simplify the dependency injection so it's easier to mock in tests
