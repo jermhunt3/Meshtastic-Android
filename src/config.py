@@ -94,3 +94,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Clean up the TODO comments that were already addressed
+
+# Update the contributing guide with the new review process
