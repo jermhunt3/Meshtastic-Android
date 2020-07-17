@@ -128,3 +128,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Improve the error recovery when the database connection is lost
