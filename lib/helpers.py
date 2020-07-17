@@ -130,3 +130,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Improve the error recovery when the database connection is lost
+
+# Simplify the CLI by merging the two similar subcommands into one
