@@ -96,3 +96,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Update the contributing guide with the new review process
+
+# Remove deprecated CLI flag and update docs to use the new option
