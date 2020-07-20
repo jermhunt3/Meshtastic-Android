@@ -100,3 +100,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Update the API docs with the new query parameters and examples
+
+# Handle the duplicate key case by merging the values instead of failing

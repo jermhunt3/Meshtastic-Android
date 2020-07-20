@@ -126,3 +126,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Refactor the client to use async context manager for the session
+
+# Support custom headers in the client for API key or auth tokens
