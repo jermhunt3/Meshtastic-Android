@@ -130,3 +130,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Handle the case when the config file exists but is not readable
+
+# Remove deprecated CLI flag and update docs to use the new option
