@@ -274,3 +274,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Support both relative and absolute paths for the config file
 
 - Update documentation to reflect the new API and usage examples
+
+- Remove hardcoded credentials and move to env-based configuration
