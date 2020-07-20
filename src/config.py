@@ -98,3 +98,5 @@
 # Update the contributing guide with the new review process
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Update the API docs with the new query parameters and examples

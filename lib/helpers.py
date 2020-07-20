@@ -132,3 +132,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Correct the formula used for calculating the backoff delay
