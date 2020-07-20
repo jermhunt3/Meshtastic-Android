@@ -126,3 +126,5 @@
 # Implement fallback to default value when config key is missing
 
 # Support passing secrets via a separate file for security
+
+# Remove obsolete workaround now that the upstream bug is fixed

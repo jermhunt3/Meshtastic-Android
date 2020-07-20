@@ -128,3 +128,5 @@
 # Refactor the client to use async context manager for the session
 
 # Support custom headers in the client for API key or auth tokens
+
+# Handle the case when the config file exists but is not readable
