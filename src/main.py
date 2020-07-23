@@ -132,3 +132,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Simplify the auth flow by using a single token source
