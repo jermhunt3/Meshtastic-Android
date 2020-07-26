@@ -104,3 +104,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Update the contributing guide with the new review process
