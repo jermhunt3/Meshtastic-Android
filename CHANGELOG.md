@@ -1425,3 +1425,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-07-17
 - Refactor error handling to use a custom exception hierarchy
+
+## 2020-07-26
+- Bump the CI image to use the latest stable runner version
