@@ -124,3 +124,5 @@
 # Update the license file and add the new third-party notices
 
 # Remove the experimental feature that didn't make it into the release
+
+# Remove the deprecated wrapper and use the library API directly
