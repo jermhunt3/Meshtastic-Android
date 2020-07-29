@@ -134,3 +134,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Correct the formula used for calculating the backoff delay
+
+# Update the API docs with the new query parameters and examples
