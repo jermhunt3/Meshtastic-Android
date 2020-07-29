@@ -134,3 +134,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Simplify the auth flow by using a single token source
+
+# Refactor the data layer to separate read and write paths

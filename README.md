@@ -278,3 +278,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Remove hardcoded credentials and move to env-based configuration
 
 - Bump the Docker base image to get the latest security patches
+
+- Update the contributing guide with the new review process
