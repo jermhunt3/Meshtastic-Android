@@ -284,3 +284,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Simplify the CLI by merging the two similar subcommands into one
 
 - Handle timeout gracefully and return a clear error to the caller
+
+- Adjust the threshold so we only log when it's actually an issue

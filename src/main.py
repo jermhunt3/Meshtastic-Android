@@ -136,3 +136,5 @@
 # Simplify the auth flow by using a single token source
 
 # Refactor the data layer to separate read and write paths
+
+# Support loading config from multiple files with later overriding earlier
