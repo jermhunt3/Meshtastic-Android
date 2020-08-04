@@ -1428,3 +1428,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-07-26
 - Bump the CI image to use the latest stable runner version
+
+## 2020-08-04
+- Add validation for the config schema before applying settings
