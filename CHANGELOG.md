@@ -1434,3 +1434,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-08-04
 - Fix the off-by-one error in the date range iterator
+
+## 2020-08-04
+- Adjust log level for noisy messages that were filling the logs

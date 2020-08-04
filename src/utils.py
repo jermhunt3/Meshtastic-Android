@@ -128,3 +128,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Handle missing optional field in the response without raising
+
+# Clean up the TODO comments that were already addressed
