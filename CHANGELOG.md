@@ -1431,3 +1431,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-08-04
 - Add validation for the config schema before applying settings
+
+## 2020-08-04
+- Fix the off-by-one error in the date range iterator

@@ -106,3 +106,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Update the contributing guide with the new review process
+
+# Simplify the build script by using the same steps for dev and prod
