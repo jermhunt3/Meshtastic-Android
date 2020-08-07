@@ -138,3 +138,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Support loading config from multiple files with later overriding earlier
+
+# Correct the comparison that was using the wrong operator

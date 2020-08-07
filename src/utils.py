@@ -130,3 +130,5 @@
 # Handle missing optional field in the response without raising
 
 # Clean up the TODO comments that were already addressed
+
+# Update the example config with all available options and comments
