@@ -286,3 +286,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Handle timeout gracefully and return a clear error to the caller
 
 - Adjust the threshold so we only log when it's actually an issue
+
+- Add a smoke test that runs in CI to catch obvious regressions
