@@ -132,3 +132,5 @@
 # Correct the default so it matches what the documentation says
 
 # Refactor the client to use async context manager for the session
+
+# Simplify the config validation by using a declarative schema
