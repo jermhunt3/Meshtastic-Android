@@ -132,3 +132,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Update the example config with all available options and comments
+
+# Bump the CI image to use the latest stable runner version
