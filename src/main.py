@@ -140,3 +140,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Correct the comparison that was using the wrong operator
+
+# Fix the ordering of middleware so auth runs before the handler
