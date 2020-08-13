@@ -108,3 +108,5 @@
 # Update the contributing guide with the new review process
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Handle timeout gracefully and return a clear error to the caller
