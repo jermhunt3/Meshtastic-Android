@@ -1443,3 +1443,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-08-16
 - Support passing options through the config file as well as CLI
+
+## 2020-08-16
+- Clean up leftover code from the previous implementation

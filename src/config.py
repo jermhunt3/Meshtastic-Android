@@ -110,3 +110,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Improve error message when the required env var is not set
