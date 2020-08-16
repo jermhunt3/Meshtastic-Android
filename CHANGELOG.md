@@ -1437,3 +1437,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-08-04
 - Adjust log level for noisy messages that were filling the logs
+
+## 2020-08-16
+- Support passing options through the config file as well as CLI

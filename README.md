@@ -288,3 +288,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Adjust the threshold so we only log when it's actually an issue
 
 - Add a smoke test that runs in CI to catch obvious regressions
+
+- Bump dependency to get the security fix for the reported CVE
