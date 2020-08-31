@@ -142,3 +142,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Simplify the config merge logic so overrides are predictable

@@ -136,3 +136,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Simplify the config merge logic so overrides are predictable
