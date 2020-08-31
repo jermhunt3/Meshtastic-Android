@@ -134,3 +134,5 @@
 # Update the example config with all available options and comments
 
 # Bump the CI image to use the latest stable runner version
+
+# Adjust the queue size to prevent drops under burst traffic
