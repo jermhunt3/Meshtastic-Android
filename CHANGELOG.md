@@ -1452,3 +1452,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-08-25
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+## 2020-08-31
+- Support environment-specific overrides via separate config files
