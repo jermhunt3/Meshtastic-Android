@@ -144,3 +144,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Simplify the config merge logic so overrides are predictable
+
+# Adjust timeout and retry settings based on production observations

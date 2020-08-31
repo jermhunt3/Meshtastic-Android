@@ -114,3 +114,5 @@
 # Improve error message when the required env var is not set
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Remove hardcoded credentials and move to env-based configuration
