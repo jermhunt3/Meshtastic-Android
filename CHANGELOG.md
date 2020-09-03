@@ -1455,3 +1455,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-08-31
 - Support environment-specific overrides via separate config files
+
+## 2020-09-03
+- Implement proper cleanup of resources when the process receives SIGTERM

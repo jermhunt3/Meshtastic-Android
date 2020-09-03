@@ -146,3 +146,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Adjust timeout and retry settings based on production observations
+
+# Support optional config file path via env var for easier deployment
