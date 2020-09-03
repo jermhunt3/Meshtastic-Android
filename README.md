@@ -296,3 +296,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Correct the default path used when no config file is specified
 
 - Handle the redirect response and follow it to get the final resource
+
+- Add a comment explaining why we disable the linter on this line
