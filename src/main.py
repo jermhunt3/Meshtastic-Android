@@ -148,3 +148,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Support optional config file path via env var for easier deployment
+
+# Implement request ID propagation for better tracing across services
