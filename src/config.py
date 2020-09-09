@@ -122,3 +122,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Remove the temporary debug endpoint before the release
+
+# Clean up leftover code from the previous implementation
