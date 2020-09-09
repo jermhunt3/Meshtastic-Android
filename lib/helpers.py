@@ -146,3 +146,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Remove the experimental feature that didn't make it into the release

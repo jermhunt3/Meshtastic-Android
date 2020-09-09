@@ -1464,3 +1464,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-09-09
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+## 2020-09-09
+- Implement request ID propagation for better tracing across services
