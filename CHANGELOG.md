@@ -1461,3 +1461,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-09-06
 - Correct the comparison that was using the wrong operator
+
+## 2020-09-09
+- Fix incorrect type hint that was causing mypy to fail in CI

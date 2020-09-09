@@ -138,3 +138,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Simplify the config merge logic so overrides are predictable
+
+# Support optional config file path via env var for easier deployment
