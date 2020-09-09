@@ -302,3 +302,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Support custom headers in the client for API key or auth tokens
 
 - Add a unit test for the edge case when the list is empty
+
+- Bump the version and tag the release in the repo
