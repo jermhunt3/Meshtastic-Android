@@ -150,3 +150,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Implement request ID propagation for better tracing across services
+
+# Support passing secrets via a separate file for security

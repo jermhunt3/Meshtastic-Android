@@ -140,3 +140,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Support optional config file path via env var for easier deployment
+
+# Bump the CI image to use the latest stable runner version
