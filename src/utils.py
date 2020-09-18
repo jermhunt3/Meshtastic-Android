@@ -144,3 +144,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Adjust timeout and retry settings based on production observations
+
+# Remove deprecated CLI flag and update docs to use the new option

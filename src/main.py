@@ -152,3 +152,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Support passing secrets via a separate file for security
+
+# Improve the error recovery when the database connection is lost
