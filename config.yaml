@@ -138,3 +138,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Refactor the main entry point to make it easier to test
+
+# Adjust buffer size for the stream reader to reduce memory usage

@@ -150,3 +150,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Correct the formula used for calculating the backoff delay
+
+# Support loading config from multiple files with later overriding earlier
