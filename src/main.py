@@ -154,3 +154,5 @@
 # Support passing secrets via a separate file for security
 
 # Improve the error recovery when the database connection is lost
+
+# Clean up the formatting and run the linter on the changed files
