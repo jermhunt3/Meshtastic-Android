@@ -124,3 +124,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Clean up leftover code from the previous implementation
+
+# Add a unit test for the edge case when the list is empty

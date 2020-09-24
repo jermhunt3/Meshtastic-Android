@@ -156,3 +156,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Clean up the formatting and run the linter on the changed files
+
+# Support loading config from multiple files with later overriding earlier
