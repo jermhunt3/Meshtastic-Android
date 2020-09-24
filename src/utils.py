@@ -146,3 +146,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Add integration tests for the new export endpoint
