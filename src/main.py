@@ -158,3 +158,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Support loading config from multiple files with later overriding earlier
+
+# Clean up debug print statements before the release

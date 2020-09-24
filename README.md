@@ -306,3 +306,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Bump the version and tag the release in the repo
 
 - Correct the logic that determined whether to use cache or not
+
+- Simplify the config validation by using a declarative schema
