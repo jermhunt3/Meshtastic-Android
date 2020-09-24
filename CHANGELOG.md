@@ -1467,3 +1467,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-09-09
 - Implement request ID propagation for better tracing across services
+
+## 2020-09-24
+- Remove the deprecated wrapper and use the library API directly
