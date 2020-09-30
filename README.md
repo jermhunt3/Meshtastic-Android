@@ -308,3 +308,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Correct the logic that determined whether to use cache or not
 
 - Simplify the config validation by using a declarative schema
+
+- Support both YAML and JSON config formats for flexibility

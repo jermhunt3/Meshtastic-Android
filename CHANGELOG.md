@@ -1473,3 +1473,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-09-30
 - Improve the setup script to check for required tools before running
+
+## 2020-09-30
+- Update the API docs with the new query parameters and examples
