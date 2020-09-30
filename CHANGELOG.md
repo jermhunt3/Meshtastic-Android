@@ -1470,3 +1470,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-09-24
 - Remove the deprecated wrapper and use the library API directly
+
+## 2020-09-30
+- Improve the setup script to check for required tools before running
