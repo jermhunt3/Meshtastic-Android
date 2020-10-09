@@ -156,3 +156,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Clean up the commented-out code that was left from debugging
+
+# Clean up unused imports and fix formatting to match the project style guide
