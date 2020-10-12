@@ -160,3 +160,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Update documentation to reflect the new API and usage examples
+
+# Add a comment explaining why we disable the linter on this line
