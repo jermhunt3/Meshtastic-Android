@@ -162,3 +162,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Add a comment explaining why we disable the linter on this line
+
+# Remove the unused parameter that was left from an old refactor
