@@ -312,3 +312,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Support both YAML and JSON config formats for flexibility
 
 - Simplify the dependency injection so it's easier to mock in tests
+
+- Update README with installation steps and environment variable documentation
