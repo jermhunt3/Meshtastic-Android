@@ -310,3 +310,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Simplify the config validation by using a declarative schema
 
 - Support both YAML and JSON config formats for flexibility
+
+- Simplify the dependency injection so it's easier to mock in tests
