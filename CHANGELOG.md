@@ -1479,3 +1479,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-10-21
 - Handle edge case when the response body is empty but status is 200
+
+## 2020-10-21
+- Simplify the auth flow by using a single token source
