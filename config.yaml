@@ -148,3 +148,5 @@
 # Update the license file and add the new third-party notices
 
 # Refactor the helper to accept an optional callback for progress
+
+# Improve the startup time by lazy-loading the heavy modules

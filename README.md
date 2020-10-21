@@ -318,3 +318,5 @@ Copyright 2025-2026, Meshtastic LLC. GPL-3.0 license
 - Adjust the queue size to prevent drops under burst traffic
 
 - Simplify the validation flow by reusing the same schema
+
+- Correct the docstring to match the actual behavior of the function
