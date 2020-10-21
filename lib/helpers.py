@@ -166,3 +166,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Handle the case when the external service returns an empty list
+
+# Support custom headers in the client for API key or auth tokens
