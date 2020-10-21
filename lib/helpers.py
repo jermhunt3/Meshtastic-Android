@@ -164,3 +164,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Remove the unused parameter that was left from an old refactor
+
+# Handle the case when the external service returns an empty list

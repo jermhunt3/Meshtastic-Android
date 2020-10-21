@@ -1482,3 +1482,6 @@ Changes since [`v2.8.5`](https://github.com/meshtastic/Meshtastic-Android/releas
 
 ## 2020-10-21
 - Simplify the auth flow by using a single token source
+
+## 2020-10-21
+- Clean up the formatting and run the linter on the changed files
